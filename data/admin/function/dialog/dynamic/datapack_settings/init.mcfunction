@@ -12,9 +12,6 @@ execute if data storage eden:datapack nice_mob_manager run \
 execute if data storage eden:datapack nice_actions run \
     data modify storage eden:settings nice_admin_tools.datapack_settings.dialog append value {"label": "Nice Actions","action": {"type": "minecraft:run_command","command": "function minecraft:nice_actions"}}
 
-execute if data storage eden:datapack nice_villager_type_changer run \
-    data modify storage eden:settings nice_admin_tools.datapack_settings.dialog append value {"label": "Nice Villager Type Changer","action": {"type": "minecraft:run_command","command": "function minecraft:villager_type_changer"}}
-
 execute if data storage eden:datapack nice_keep_inventory run \
     data modify storage eden:settings nice_admin_tools.datapack_settings.dialog append value {"label": "Nice Keep Inventory","action": {"type": "minecraft:run_command","command": "function minecraft:keep_inventory"}}
 
