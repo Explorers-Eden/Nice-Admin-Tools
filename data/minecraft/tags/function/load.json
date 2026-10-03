@@ -1,7 +1,5 @@
 {
   "values": [
-    "admin:load",
-    "admin:mannequin/rotate",
-    "admin:spectate/remove_effect/init"
+    "admin:load"
   ]
 }
